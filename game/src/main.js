@@ -121,7 +121,7 @@ function handleKeys() {
     if (has('Enter')) startRun(G.endless);
     else if (has('Escape') || has('KeyT')) toTitle();
   } else if (G.mode === 'hangar') {
-    if (has('Escape') || has('Enter')) { if (has('Escape')) toTitle(); }
+    if (has('Escape') || has('KeyH')) toTitle();
     else if (has('KeyC') || has('KeyQ') || has('KeyE')) cycleShip();
     else {
       for (let i = 0; i < 9; i++) {
@@ -193,9 +193,7 @@ function drawSelftestOverlay() {
 function render() {
   if (G.mode === 'hangar') { drawHangar(ctx, G); return; }
   if (G.mode === 'records') { drawRecords(ctx, G); return; }
-  renderFrame(ctx, G);
-  drawParticles(ctx, G);
-  drawFloaters(ctx, G);
+  renderFrame(ctx, G); // world.js already draws particles + floaters once
   if (G.mode === 'title') drawTitle(ctx, G);
   else if (G.mode === 'over') drawGameOver(ctx, G);
   else if (G.mode === 'play') {
