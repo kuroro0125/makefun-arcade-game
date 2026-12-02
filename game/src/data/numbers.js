@@ -1,0 +1,61 @@
+// numbers.js — PULSEGRID single tuning source: every balance constant lives here.
+export const NUM = {
+  W: 1280,
+  H: 800,
+  playerSpeed: 335,
+  playerR: 14,
+  playerHp: 100,
+  fireInterval: 0.15,
+  bulletSpeed: 780,
+  bulletR: 4,
+  bulletDmg: 1,
+  startLives: 3,
+  comboWindow: 2.5,
+  comboBonusEvery: 10,
+  comboBonusScore: 100,
+  pickupChance: 0.15,
+  invulnTime: 1.2,
+  waveIntroTime: 2.2,
+  waveClearBonus: 250,
+  shardPerKill: 1,
+  // Player / movement
+  playerAccel: 2400,
+  playerDrag: 6.5,
+  dashSpeed: 720,
+  dashTime: 0.16,
+  dashCooldown: 1.6,
+  // Bullets / enemies
+  enemyBulletSpeed: 300,
+  enemyBulletR: 5,
+  enemyContactDmg: 12,
+  enemyBulletDmg: 10,
+  spawnMargin: 48,
+  maxEnemiesOnScreen: 64,
+  // Pickups / shards
+  shardValue: 1,
+  shardMagnetRadius: 140,
+  shardPickupRadius: 26,
+  shardLifetime: 9,
+  pickupLifetime: 10,
+  pickupRadius: 16,
+  // Combo / score
+  comboMax: 99,
+  scorePerHit: 10,
+  // Waves / endless
+  endlessScaleHp: 0.12,
+  endlessScaleCount: 0.18,
+  endlessScaleSpeed: 0.02,
+  // Effects / feel
+  shakeOnHit: 6,
+  shakeOnKill: 3,
+  hitFlashTime: 0.08,
+  slowMoOnDeath: 0.35,
+  // Powerups
+  powerDurationBase: 8,
+  novaDamage: 999,
+  novaRadius: 900,
+  repairAmount: 40,
+  // Arena
+  arenaPadding: 24,
+  starCount: 110,
+};
