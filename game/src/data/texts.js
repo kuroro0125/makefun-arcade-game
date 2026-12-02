@@ -1,0 +1,36 @@
+// texts.js — PULSEGRID UI text: titles, help, tips and end-of-run diagnosis templates.
+export const TEXTS = {
+  gameTitle: 'PULSEGRID',
+  tagline: 'Hold the grid. Break the wave.',
+  howTo: [
+    'Move — WASD / Arrow Keys (or drag on touch)',
+    'Aim — Mouse · Fire — Hold Mouse / Space',
+    'Dash — Shift / Double-tap move',
+    'Pause — P or Esc',
+    'Collect shards from kills to buy hangar upgrades',
+    'Grab powerups: shield, overdrive, triad, magnet, nova, repair',
+    'Chain kills without pausing to build your combo multiplier',
+    'Survive all 16 waves — then push Endless as far as you can',
+  ],
+  victoryLine: 'GRID SECURED — You broke all 16 waves. The neon holds because you did.',
+  diagnosis: {
+    title: 'RUN DIAGNOSIS',
+    survived: 'You reached Wave {wave} and scored {score}.',
+    topThreat: 'Biggest threat: {enemy} ended most of your runs at you.',
+    combo: 'Best combo: x{combo} — chain kills inside {window}s to grow it.',
+    accuracy: 'Accuracy {accuracy}% — tighter aim means faster wave clears.',
+    shards: 'Shards banked: {shards}. Spend them in the Hangar before your next run.',
+    tipLine: 'Coach tip: {tip}',
+    fallbackThreat: 'the swarm',
+  },
+  tips: [
+    'Tip: Kill Kamikazes early — their explosion is the cheapest death in the grid.',
+    'Tip: Splitters spawn Mites on death. Clear the Mites before chasing anything else.',
+    'Tip: Save a Nova Bomb pickup for boss spawns and Bulwark walls.',
+    'Tip: The Phantom is tiny — thread bullet patterns instead of running from them.',
+    'Tip: Combo pays: every 10-chain banks bonus score, so keep firing between waves.',
+    'Tip: Snipers keep their distance. Dash in, burst them down, dash out.',
+  ],
+  hangarTitle: 'HANGAR — UPGRADES',
+  recordsTitle: 'RECORDS',
+};
